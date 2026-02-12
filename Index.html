@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DevOps Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>DevOps Dashboard</h2>
+      <nav>
+        <ul>
+          <li class="active">Dashboard</li>
+          <li>Projects</li>
+          <li>Tasks</li>
+          <li>Reports</li>
+          <li>Settings</li>
+        </ul>
+        <div class="team-section">
+          <p>TEAM</p>
+          <ul>
+            <li>Members</li>
+            <li>Calendar</li>
+          </ul>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- Main content -->
+    <main class="main-content">
+      <header class="header">
+        <h1>DevOps Dashboard</h1>
+        <input type="text" placeholder="Search..." />
+        <div class="avatar">JD</div>
+      </header>
+
+      <!-- Stats -->
+      <section class="stats">
+        <div class="card blue">
+          <h3>24</h3>
+          <p>Active Projects</p>
+        </div>
+        <div class="card yellow">
+          <h3>58</h3>
+          <p>Pending Tasks</p>
+        </div>
+        <div class="card green">
+          <h3>$89,450</h3>
+          <p>Revenue This Month</p>
+        </div>
+        <div class="card light-blue">
+          <h3>92%</h3>
+          <p>Deployment Success</p>
+        </div>
+      </section>
+
+      <!-- Recent Projects -->
+      <!-- Recent Projects -->
+<section class="projects">
+  <div class="section-header">
+    <h2>Recent Projects</h2>
+    <button>View All</button>
+  </div>
+  <ul class="project-list">
+    <li class="project">
+      <span>Microservices Migration</span>
+      <span class="badge completed">Completed</span>
+    </li>
+    <li class="project">
+      <span>Database Optimization</span>
+      <span class="badge in-progress">In Progress</span>
+    </li>
+    <li class="project">
+      <span>Security Audit</span>
+      <span class="badge planning">Planning</span>
+    </li>
+    <li class="project">
+      <span>Cloud Migration</span>
+      <span class="badge delayed">Delayed</span>
+    </li>
+  </ul>
+</section>
+
+
+      <!-- Recent Tasks -->
+<section class="tasks">
+  <div class="section-header">
+    <h2>Recent Tasks</h2>
+    <button>Add Task</button>
+  </div>
+  <ul class="task-list">
+    <li class="task">
+      <span class="task-text">Update Kubernetes cluster - Today (MK)</span>
+      <span class="badge to-do">To Do</span>
+    </li>
+    <li class="task">
+      <span class="task-text">Implement CI/CD pipeline - Tomorrow (JS)</span>
+      <span class="badge in-progress">In Progress</span>
+    </li>
+    <li class="task">
+      <span class="task-text">Setup monitoring dashboard - Yesterday (AL)</span>
+      <span class="badge completed">Completed</span>
+    </li>
+    <li class="task">
+      <span class="task-text">Security patch deployment - Next Week (RP)</span>
+      <span class="badge to-do">To Do</span>
+    </li>
+  </ul>
+</section>
+
+
+      <!-- Progress Overview -->
+<section class="progress-overview">
+  <h2>Progress Overview</h2>
+  <div class="bar">
+    <div class="bar-header">
+      <label>Project Completion</label>
+      <span class="bar-percent">85%</span>
+    </div>
+    <div class="progress blue" style="width: 85%;"></div>
+  </div>
+  <div class="bar">
+    <div class="bar-header">
+      <label>Deployment Success Rate</label>
+      <span class="bar-percent">92%</span>
+    </div>
+    <div class="progress green" style="width: 92%;"></div>
+  </div>
+  <div class="bar">
+    <div class="bar-header">
+      <label>Incident Resolution</label>
+      <span class="bar-percent">78%</span>
+    </div>
+    <div class="progress yellow" style="width: 78%;"></div>
+  </div>
+  <div class="bar">
+    <div class="bar-header">
+      <label>Automation Coverage</label>
+      <span class="bar-percent">65%</span>
+    </div>
+    <div class="progress light-blue" style="width: 65%;"></div>
+  </div>
+</section>
+
+
+      <!-- Revenue -->
+      <section class="revenue">
+        <h2>Revenue</h2>
+        <h3>$89,450 <span class="growth">+12.5%</span></h3>
+        <canvas id="revenueChart" width="400" height="200"></canvas>
+      </section>
+    </main>
+  </div>
+  <!-- Reports -->
+<section class="reports">
+  <h2>Reports</h2>
+  <ul class="report-list">
+    <li>
+      <div class="report-text">
+        <strong>Weekly Deployment Report</strong>
+        <p>Generated 2 days ago</p>
+      </div>
+      <button class="download-btn">⬇️</button>
+    </li>
+    <li>
+      <div class="report-text">
+        <strong>Incident Response Summary</strong>
+        <p>Generated 5 days ago</p>
+      </div>
+      <button class="download-btn">⬇️</button>
+    </li>
+    <li>
+      <div class="report-text">
+        <strong>Performance Metrics</strong>
+        <p>Generated 1 week ago</p>
+      </div>
+      <button class="download-btn">⬇️</button>
+    </li>
+    <li>
+      <div class="report-text">
+        <strong>Security Audit Report</strong>
+        <p>Generated 2 weeks ago</p>
+      </div>
+      <button class="download-btn">⬇️</button>
+    </li>
+  </ul>
+</section>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
